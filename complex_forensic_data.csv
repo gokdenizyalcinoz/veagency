@@ -1,0 +1,61 @@
+Representative,Revenue,Deal_Status,Ad_Spend,Source,Lead_Quality,Cycle_Time_Days,Activity_Count
+Jordan Belfort,12000,Closed,500,Meta,High,12,45
+Sarah Jenkins,8500,Pending,400,Google Ads,Medium,18,22
+Michael Scott,0,Lost,200,LinkedIn,Low,5,8
+Jordan Belfort,15000,Closed,600,Meta,High,10,38
+Elena Rodriguez,9200,Pending,450,Google Ads,Medium,22,15
+Sarah Jenkins,7800,Closed,350,Organic,High,15,30
+David Goggins,25000,Closed,1200,LinkedIn,High,8,120
+Michael Scott,4200,Pending,150,Meta,Low,30,5
+Elena Rodriguez,11000,Closed,500,Google Ads,High,14,40
+Jordan Belfort,9000,Pending,400,Meta,Medium,25,18
+Sarah Jenkins,13500,Closed,550,LinkedIn,High,11,55
+David Goggins,32000,Closed,1500,LinkedIn,High,7,145
+Michael Scott,2100,Closed,100,Organic,Low,45,12
+Elena Rodriguez,0,Lost,300,Google Ads,Medium,10,10
+Jordan Belfort,18000,Closed,700,Meta,High,9,50
+Sarah Jenkins,10500,Pending,450,Meta,Medium,20,19
+David Goggins,28000,Closed,1300,LinkedIn,High,6,110
+Michael Scott,5500,Closed,250,Google Ads,Medium,35,28
+Elena Rodriguez,12500,Closed,600,LinkedIn,High,13,42
+Jordan Belfort,22000,Closed,900,Meta,High,8,65
+Sarah Jenkins,0,Lost,500,Google Ads,Low,12,7
+David Goggins,45000,Closed,2000,LinkedIn,High,5,180
+Michael Scott,3800,Pending,200,Organic,Medium,40,14
+Elena Rodriguez,14000,Closed,700,Meta,High,11,48
+Jordan Belfort,11000,Pending,500,Google Ads,Medium,28,21
+Sarah Jenkins,16000,Closed,800,LinkedIn,High,10,60
+David Goggins,29000,Closed,1400,LinkedIn,High,7,125
+Michael Scott,0,Lost,150,Meta,Low,15,4
+Elena Rodriguez,15500,Closed,750,Organic,High,12,55
+Jordan Belfort,25000,Closed,1100,Meta,High,7,80
+Sarah Jenkins,12000,Pending,600,Google Ads,Medium,25,24
+David Goggins,35000,Closed,1700,LinkedIn,High,6,155
+Michael Scott,6800,Closed,300,Meta,Medium,32,35
+Elena Rodriguez,17000,Closed,850,LinkedIn,High,10,62
+Jordan Belfort,14500,Pending,650,Google Ads,Medium,30,22
+Sarah Jenkins,19000,Closed,950,Organic,High,9,70
+David Goggins,52000,Closed,2500,LinkedIn,High,4,210
+Michael Scott,4500,Pending,250,LinkedIn,Low,42,10
+Elena Rodriguez,0,Lost,400,Meta,Low,20,6
+Jordan Belfort,28000,Closed,1200,Meta,High,6,95
+Sarah Jenkins,13500,Pending,700,Google Ads,Medium,28,26
+David Goggins,31000,Closed,1500,LinkedIn,High,7,130
+Michael Scott,7200,Closed,350,Organic,Medium,30,38
+Elena Rodriguez,18500,Closed,900,Meta,High,11,68
+Jordan Belfort,15000,Pending,700,LinkedIn,Medium,35,20
+Sarah Jenkins,21000,Closed,1000,Meta,High,8,75
+David Goggins,40000,Closed,1900,LinkedIn,High,5,190
+Michael Scott,0,Lost,200,Google Ads,Low,18,5
+Elena Rodriguez,20000,Closed,1000,Organic,High,10,72
+Jordan Belfort,31000,Closed,1400,Meta,High,5,110
+Sarah Jenkins,14500,Pending,750,LinkedIn,Medium,30,28
+David Goggins,33000,Closed,1600,LinkedIn,High,7,140
+Michael Scott,8500,Closed,400,Meta,Medium,28,42
+Elena Rodriguez,19000,Pending,950,Google Ads,Medium,32,25
+Jordan Belfort,0,Lost,600,Organic,Low,22,9
+Sarah Jenkins,25000,Closed,1200,Meta,High,7,88
+David Goggins,58000,Closed,2800,LinkedIn,High,4,240
+Michael Scott,5200,Pending,300,Google Ads,Low,45,12
+Elena Rodriguez,22000,Closed,1100,LinkedIn,High,9,80
+Jordan Belfort,35000,Closed,1600,Meta,High,5,125

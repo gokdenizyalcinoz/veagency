@@ -1,0 +1,16 @@
+Deal_ID,Representative,Deal_Status,Revenue,Pipeline_Stage,Ad_Spend,Source,Lead_Quality,Cycle_Time_Days
+TR-001,Alice,Closed,12500,Closed,1200,Google Ads,High,14
+TR-002,Bob,Pending,8500,In Review,800,LinkedIn,Medium,22
+TR-003,Charlie,Closed,15000,Closed,2000,Direct,High,9
+TR-004,Alice,Lost,4500,Dropped,300,Facebook,Low,4
+TR-005,Bob,Closed,7200,Closed,500,Google Ads,Medium,18
+TR-006,Charlie,Pending,25000,Negotiation,4000,LinkedIn,High,45
+TR-007,Alice,Pending,11000,Discovery,1500,Google Ads,Medium,12
+TR-008,Bob,Closed,9800,Closed,900,TikTok,High,25
+TR-009,Charlie,Lost,12000,Decision,1800,Facebook,Low,30
+TR-010,Alice,Closed,14200,Closed,1100,LinkedIn,High,21
+TR-011,Bob,Pending,3000,Discovery,200,Direct,Low,3
+TR-012,Charlie,Closed,18500,Closed,2500,Google Ads,High,11
+TR-013,Alice,Pending,9000,In Review,1000,LinkedIn,Medium,19
+TR-014,Bob,Closed,11500,Closed,1300,Facebook,High,16
+TR-015,Charlie,Pending,40000,Negotiation,5000,Direct,High,60

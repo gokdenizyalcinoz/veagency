@@ -1,0 +1,42 @@
+/* --- Dashboard Specific Styles --- */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) 1.5fr;
+    gap: var(--s8);
+    margin-top: var(--s12);
+}
+
+.stat-card {
+    background: var(--obsidian-alt);
+    border: 1px solid var(--border);
+    padding: var(--s8);
+    border-radius: 20px;
+}
+
+.stat-value {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--cyan);
+    font-family: var(--font-data);
+}
+
+.stat-label {
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    font-size: 0.8rem;
+    color: var(--muted-white);
+}
+
+.ai-brief {
+    grid-column: span 3;
+    background: rgba(0, 240, 255, 0.05);
+    border: 1px solid var(--cyan);
+    padding: var(--s8);
+    border-radius: 20px;
+    margin-top: var(--s8);
+}
+
+.ai-brief h4 {
+    color: var(--cyan);
+    margin-bottom: var(--s4);
+}
